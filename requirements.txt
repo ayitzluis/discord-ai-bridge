@@ -1,0 +1,1 @@
+discord.py>=2.3  # only for src/ai_bridge/bot.py; protocol+webhook are stdlib
